@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome Back</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="login-card">
+    <section class="form-panel">
+      <a class="brand" href="#" aria-label="Aperture home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>Aperture</span>
+      </a>
+
+      <div class="form-content">
+        <header>
+          <p class="eyebrow">SECURE SIGN IN</p>
+          <h1>Welcome back</h1>
+          <p class="subtitle">Enter your details to access your workspace.</p>
+        </header>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            <span class="error" id="emailError"></span>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="password">Password</label>
+              <a href="#">Forgot password?</a>
+            </div>
+            <div class="password-wrap">
+              <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="6">
+              <button class="toggle-password" type="button" aria-label="Show password" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.1 12s3.6-6 9.9-6 9.9 6 9.9 6-3.6 6-9.9 6-9.9-6-9.9-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </button>
+            </div>
+            <span class="error" id="passwordError"></span>
+          </div>
+
+          <label class="remember">
+            <input type="checkbox" name="remember">
+            <span>Remember me for 30 days</span>
+          </label>
+
+          <button class="sign-in" type="submit">Sign in</button>
+          <p class="status" id="status" role="status"></p>
+        </form>
+
+        <p class="signup">Don't have an account? <a href="#">Create account</a></p>
+      </div>
+    </section>
+
+    <aside class="visual-panel" aria-label="Workspace preview">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="glass-card">
+        <div class="card-top">
+          <span class="avatar">AK</span>
+          <div>
+            <p>Design workspace</p>
+            <span>Team workspace</span>
+          </div>
+          <button aria-label="More options">•••</button>
+        </div>
+        <div class="chart">
+          <div class="chart-head">
+            <span>Project activity</span>
+            <strong>84%</strong>
+          </div>
+          <div class="bars" aria-hidden="true">
+            <span style="--h:42%"></span><span style="--h:64%"></span><span style="--h:48%"></span><span style="--h:78%"></span><span style="--h:58%"></span><span style="--h:92%"></span><span style="--h:72%"></span>
+          </div>
+        </div>
+        <div class="task-row">
+          <span class="check">✓</span>
+          <div><p>Website launch</p><span>Completed today</span></div>
+          <strong>+18%</strong>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
