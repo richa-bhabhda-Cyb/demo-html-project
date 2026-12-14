@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WellPath | Health Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a class="brand sidebar-brand" href="dashboard.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>WellPath</span></a>
+    <nav class="side-nav" aria-label="Main navigation">
+      <a class="active" href="dashboard.html" aria-current="page"><span>⌂</span> Overview</a>
+      <a href="health-log.html"><span>◷</span> Daily health log</a>
+      <a href="#nutrition"><span>♨</span> Nutrition</a>
+    </nav>
+    <a class="profile-link" href="profile.html">
+      <span class="profile-avatar-wrap"><span class="profile-avatar" id="sidebarAvatar">U</span><img id="sidebarProfileImage" class="sidebar-profile-image hidden" alt="Profile picture"><span class="sidebar-health-dot" title="Health guidance"></span></span>
+      <span><strong id="sidebarProfileName">My account</strong><small>Personal account</small></span><b>›</b>
+    </a>
+    <button class="logout-button" id="logoutButton" type="button">↪ &nbsp; Log out</button>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <div><p class="eyebrow">HEALTH OVERVIEW</p><h1 id="dashboardGreeting">Good morning</h1></div>
+      <div class="header-actions"><button class="icon-button" aria-label="Notifications">♢</button><button class="add-entry" id="quickAdd">＋ Add entry</button></div>
+    </header>
+
+    <section class="metrics-grid" aria-label="Today's health metrics">
+      <article class="metric-card"><div class="metric-icon heart">♥</div><div><span>Heart rate</span><strong id="heartMetric">72 <small>bpm</small></strong><p>Normal range</p></div><small class="trend-up">+2%</small></article>
+      <article class="metric-card"><div class="metric-icon steps">↗</div><div><span>Daily steps</span><strong id="stepsMetric">8,420</strong><p>84% of 10k goal</p></div><small class="trend-up">+12%</small></article>
+      <article class="metric-card"><div class="metric-icon sleep">☾</div><div><span>Sleep</span><strong id="sleepMetric">7h 35m</strong><p>Good quality</p></div><small class="trend-up">+45m</small></article>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="panel weekly-panel">
+        <div class="panel-heading"><div><p class="eyebrow">ACTIVITY</p><h2>Weekly movement</h2></div><button class="select-button">This week⌄</button></div>
+        <div class="activity-chart" id="activityChart" aria-label="Weekly movement chart"><div style="--value:48%"><span>3.2k</span><i></i><small>M</small></div><div style="--value:64%"><span>4.8k</span><i></i><small>T</small></div><div style="--value:82%"><span>8.4k</span><i></i><small>W</small></div><div style="--value:58%"><span>5.1k</span><i></i><small>T</small></div><div style="--value:72%"><span>6.9k</span><i></i><small>F</small></div><div style="--value:42%"><span>3.8k</span><i></i><small>S</small></div><div style="--value:68%"><span>7.2k</span><i></i><small>S</small></div></div>
+      </article>
+
+      <article class="panel score-panel">
+        <div class="panel-heading"><div><p class="eyebrow">DAILY SCORE</p><h2>Your wellness</h2></div></div>
+        <div class="score-ring"><div><strong id="wellnessScore">84</strong><span>Excellent</span></div></div>
+        <p class="score-note">You are making great progress. <strong>Keep moving!</strong></p>
+      </article>
+
+      <article class="panel nutrition-panel" id="nutrition">
+        <div class="panel-heading"><div><p class="eyebrow">NUTRITION</p><h2>Calories today</h2></div><button class="text-button" id="openCalorieForm">＋ Add calories</button></div>
+        <div class="calorie-summary"><div class="calorie-ring"><div><strong id="calorieTotal">1,680</strong><span>of 2,200 kcal</span></div></div><div class="macro-list"><div><span><i class="protein"></i> Protein</span><strong id="proteinTotal">86g</strong></div><div><span><i class="carbs"></i> Carbs</span><strong id="carbsTotal">210g</strong></div><div><span><i class="fat"></i> Fats</span><strong id="fatTotal">52g</strong></div></div></div>
+        <form class="calorie-form hidden" id="calorieForm">
+          <input id="mealName" type="text" placeholder="Meal or food" required>
+          <input id="calorieAmount" type="number" min="1" placeholder="Calories" required>
+          <button type="submit">Save</button>
+        </form>
+      </article>
+
+      <article class="panel recent-panel">
+        <div class="panel-heading"><div><p class="eyebrow">RECENT</p><h2>Health log</h2></div><a class="text-button" href="health-log.html">View all</a></div>
+        <div class="log-list" id="dashboardLogs">
+          <div><span class="log-icon">💧</span><p><strong>Water</strong><small>2.1 litres</small></p><time>Today</time></div>
+          <div><span class="log-icon">✓</span><p><strong>Morning walk</strong><small>32 minutes</small></p><time>Today</time></div>
+        </div>
+      </article>
+
+      <article class="panel doctor-panel">
+        <div class="doctor-content">
+          <p class="eyebrow">TODAY'S GUIDANCE</p>
+          <h2>Stay on track</h2>
+          <p>Small healthy choices add up. Keep hydrated and take a short break for movement today.</p>
+          <a href="health-log.html" class="doctor-link">Update my health log →</a>
+        </div>
+        <div class="doctor-photo-wrap">
+          <img class="doctor-photo" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=85" alt="Friendly healthcare professional">
+          <span class="doctor-status">Doctor online</span>
+        </div>
+      </article>
+
+      <article class="panel notes-panel">
+        <div class="panel-heading"><div><p class="eyebrow">PERSONAL</p><h2>My notes</h2></div><span class="notes-count" id="notesCount">0 notes</span></div>
+        <form class="notes-form" id="notesForm">
+          <textarea id="noteText" rows="3" maxlength="300" placeholder="Write an appointment reminder or health note..." required></textarea>
+          <button type="submit">Add note</button>
+        </form>
+        <div class="notes-list" id="notesList"></div>
+      </article>
+    </section>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>

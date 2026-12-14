@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome Back</title>
+  <title>WellPath | Sign In</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,18 +12,18 @@
 <body>
   <main class="login-card">
     <section class="form-panel">
-      <a class="brand" href="#" aria-label="Aperture home">
+      <a class="brand" href="#" aria-label="WellPath home">
         <span class="brand-mark" aria-hidden="true">
           <span></span><span></span><span></span>
         </span>
-        <span>Aperture</span>
+        <span>WellPath</span>
       </a>
 
       <div class="form-content">
         <header>
-          <p class="eyebrow">SECURE SIGN IN</p>
+          <p class="eyebrow">PATIENT PORTAL SIGN IN</p>
           <h1>Welcome back</h1>
-          <p class="subtitle">Enter your details to access your workspace.</p>
+          <p class="subtitle">Enter your details to access your care workspace.</p>
         </header>
 
         <form id="loginForm" novalidate>
@@ -36,10 +36,10 @@
           <div class="field">
             <div class="label-row">
               <label for="password">Password</label>
-              <a href="#">Forgot password?</a>
+              <a href="forgot-password.html">Forgot password?</a>
             </div>
             <div class="password-wrap">
-              <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="6">
+              <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="8">
               <button class="toggle-password" type="button" aria-label="Show password" aria-pressed="false">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.1 12s3.6-6 9.9-6 9.9 6 9.9 6-3.6 6-9.9 6-9.9-6-9.9-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
               </button>
@@ -56,7 +56,7 @@
           <p class="status" id="status" role="status"></p>
         </form>
 
-        <p class="signup">Don't have an account? <a href="#">Create account</a></p>
+        <p class="signup">Don't have an account? <a href="signup.html">Create account</a></p>
       </div>
     </section>
 
@@ -67,14 +67,14 @@
         <div class="card-top">
           <span class="avatar">AK</span>
           <div>
-            <p>Design workspace</p>
-            <span>Team workspace</span>
+            <p>Care workspace</p>
+            <span>My health portal</span>
           </div>
           <button aria-label="More options">•••</button>
         </div>
         <div class="chart">
           <div class="chart-head">
-            <span>Project activity</span>
+            <span>Care activity</span>
             <strong>84%</strong>
           </div>
           <div class="bars" aria-hidden="true">
@@ -83,7 +83,7 @@
         </div>
         <div class="task-row">
           <span class="check">✓</span>
-          <div><p>Website launch</p><span>Completed today</span></div>
+          <div><p>Health assessment</p><span>Completed today</span></div>
           <strong>+18%</strong>
         </div>
       </div>
