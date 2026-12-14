@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WellPath | Daily Health Log</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a class="brand sidebar-brand" href="dashboard.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>WellPath</span></a>
+    <nav class="side-nav" aria-label="Main navigation"><a href="dashboard.html"><span>⌂</span> Overview</a><a class="active" href="health-log.html" aria-current="page"><span>◷</span> Daily health log</a><a href="dashboard.html#nutrition"><span>♨</span> Nutrition</a></nav>
+    <a class="profile-link" href="profile.html">
+      <span class="profile-avatar-wrap"><span class="profile-avatar" id="sidebarAvatar">U</span><img id="sidebarProfileImage" class="sidebar-profile-image hidden" alt="Profile picture"><span class="sidebar-health-dot" title="Health guidance"></span></span>
+      <span><strong id="sidebarProfileName">My account</strong><small>Personal account</small></span><b>›</b>
+    </a>
+    <button class="logout-button" id="logoutButton" type="button">↪ &nbsp; Log out</button>
+  </aside>
+
+  <main class="dashboard-main log-main">
+    <header class="dashboard-header"><div><p class="eyebrow">DAILY RECORDS</p><h1>Health log</h1></div><button class="add-entry" id="focusLogForm">＋ Add today's log</button></header>
+
+    <section class="log-layout">
+      <article class="panel log-form-panel">
+        <div class="panel-heading"><div><p class="eyebrow">NEW ENTRY</p><h2>Record your health</h2></div></div>
+        <form id="healthLogForm">
+          <label>Date<input id="logDate" type="date" required></label>
+          <div class="form-row"><label>Weight (kg)<input id="logWeight" type="number" min="1" step="0.1" placeholder="70.0"></label><label>Water (litres)<input id="logWater" type="number" min="0" step="0.1" placeholder="2.0"></label></div>
+          <div class="form-row"><label>Steps<input id="logSteps" type="number" min="0" placeholder="8000"></label><label>Sleep (hours)<input id="logSleep" type="number" min="0" max="24" step="0.1" placeholder="7.5"></label></div>
+          <label>Calories consumed<input id="logCalories" type="number" min="0" placeholder="1800"></label>
+          <label>Notes<textarea id="logNotes" rows="4" placeholder="How did you feel today?"></textarea></label>
+          <button class="sign-in" type="submit">Save daily log</button>
+        </form>
+      </article>
+
+      <article class="panel history-panel">
+        <div class="panel-heading"><div><p class="eyebrow">HISTORY</p><h2>Recent health logs</h2></div></div>
+        <div class="history-list" id="historyList"></div>
+      </article>
+    </section>
+  </main>
+  <script src="health-log.js"></script>
+</body>
+</html>

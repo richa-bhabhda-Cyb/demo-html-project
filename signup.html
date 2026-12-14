@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WellPath | Create Account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <section class="auth-card">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>WellPath</span></a>
+      <div class="auth-form-wrap">
+        <p class="eyebrow">NEW MEMBER</p><h1>Create your account</h1><p class="auth-subtitle">Start tracking your health in one secure place.</p>
+        <form id="signupForm" novalidate>
+          <div class="field"><label for="fullName">Full name</label><input id="fullName" type="text" placeholder="Alex Kim" autocomplete="name" required><span class="error" id="nameError"></span></div>
+          <div class="field"><label for="signupEmail">Email address</label><input id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email" required><span class="error" id="signupEmailError"></span></div>
+          <div class="field"><label for="signupPassword">Password</label><input id="signupPassword" type="password" placeholder="Create a strong password" autocomplete="new-password" minlength="8" required><span class="password-strength" id="passwordStrength">Use 8+ characters with upper & lower case, a number, and a symbol.</span><span class="error" id="signupPasswordError"></span></div>
+          <div class="field"><label for="confirmPassword">Confirm password</label><input id="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password" minlength="8" required><span class="error" id="confirmPasswordError"></span></div>
+          <label class="remember"><input id="terms" type="checkbox" required><span>I agree to the Terms and Privacy Policy</span></label>
+          <button class="sign-in" type="submit">Create account</button><p class="status" id="signupStatus" role="status"></p>
+        </form>
+        <p class="auth-footer">Already have an account? <a href="index.html">Sign in</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="signup.js"></script>
+</body>
+</html>
